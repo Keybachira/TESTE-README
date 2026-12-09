@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 66" width="214" height="66" role="img" aria-label="Twitter"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs>
+<rect x="1" y="1" width="212" height="54" rx="14" fill="#fff"/>
+<rect x="11" y="10" width="36" height="36" rx="10" fill="#14161c"/><path transform="translate(20,19) scale(0.75)" fill="#fff" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/>
+<text x="57" y="29" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="14.5" fill="#14161c">Twitter</text>
+<text x="57" y="43" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="9.2" fill="#7a8194">@aquiles_bachira</text></svg>
